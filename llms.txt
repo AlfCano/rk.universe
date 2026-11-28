@@ -106,6 +106,12 @@ local({
 })
 ```
 
+### 📹 Installation video
+
+# An error occurred.
+
+Unable to execute JavaScript.
+
 **What happens next?** 1. R will silently attach all 73+ plugin
 libraries to your environment. 2. A clean status report will be printed
 to your console. 3. RKWard will instantly populate its top menu bar
