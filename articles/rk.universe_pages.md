@@ -167,7 +167,7 @@ to continue to YouTube
 Email or phone
 
 [Forgot
-email?](https://accounts.google.com/signin/usernamerecovery?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S1646751661:1795892083680031&flowEntry=ServiceLogin&flowName=WebLiteSignIn&hl=en&service=youtube)
+email?](https://accounts.google.com/signin/usernamerecovery?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-383510986:1795893564843826&flowEntry=ServiceLogin&flowName=WebLiteSignIn&hl=en&service=youtube)
 
 Not your computer? Use a private browsing window to sign in. [Learn more
 about using Guest
@@ -176,7 +176,7 @@ mode](https://support.google.com/accounts?p=signin_privatebrowsing&hl=en)
 Next
 
 [Create
-account](https://accounts.google.com/lifecycle/flows/signup?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S1646751661:1795892083680031&flowEntry=SignUp&flowName=GlifWebSignIn&hl=en&nogm=1&service=youtube)
+account](https://accounts.google.com/lifecycle/flows/signup?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-383510986:1795893564843826&flowEntry=SignUp&flowName=GlifWebSignIn&hl=en&nogm=1&service=youtube)
 
 AfrikaansazərbaycanbosanskicatalàČeštinaCymraegDanskDeutscheestiEnglish
 (United Kingdom)English (United States)Español (España)Español
