@@ -108,11 +108,13 @@ local({
 
 ### 📹 Installation video
 
-# An error occurred.
+Step-by-step walkthrough covering R 4.6.2, RKWard (development
+snapshot), and installing the 73+ plugins in `rk.universe`:
 
-Unable to execute JavaScript.
+[![Watch the R, RKWard & rk.universe installation
+guide](https://img.youtube.com/vi/TU_VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=TU_VIDEO_ID)
 
-------------------------------------------------------------------------
+## *Click the image above to watch the 7-minute walkthrough on YouTube.*
 
 **What happens next?**
 
