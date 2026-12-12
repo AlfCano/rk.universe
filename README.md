@@ -77,8 +77,11 @@ local({
 
 ### 📹 Installation video
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-MGUzr6_S3c?si=G_MMQgNcWR8Eby2E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Step-by-step walkthrough covering R 4.6.2, RKWard (development snapshot), and installing the 73+ plugins in `rk.universe`:
 
+[![Watch the R, RKWard & rk.universe installation guide](https://img.youtube.com/vi/TU_VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=TU_VIDEO_ID)
+
+*Click the image above to watch the 7-minute walkthrough on YouTube.*
 ---
 
 **What happens next?**  
